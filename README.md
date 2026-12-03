@@ -1,5 +1,7 @@
 # Diabetic Retinopathy Grading with CNNs (APTOS 2019)
 
+**Samir Kerkar** · Undergraduate research, University of California, Irvine
+
 Five-class severity grading of diabetic retinopathy from fundus photographs, on the public APTOS 2019 dataset. Every number below comes from the notebooks in this repo.
 
 **Best result so far:** ImageNet-pretrained ResNet-50 at 384 px, **84.0% accuracy, 0.844 weighted F1, 0.916 quadratic weighted kappa** on 701 held-out test images.
@@ -100,6 +102,7 @@ Python · TensorFlow / Keras · scikit-learn · OpenCV · pandas · matplotlib
 
 ## Author
 
-**Samir Kerkar**
-B.S. Mathematics, University of California, Irvine
+**Samir Kerkar**  
+Undergraduate research, University of California, Irvine  
+B.S. Mathematics, UC Irvine  
 Samir2000VIP@gmail.com

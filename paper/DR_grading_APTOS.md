@@ -1,6 +1,6 @@
 # Convolutional Neural Networks for Diabetic Retinopathy Grading from Fundus Images
 
-Samir Kerkar
+Samir Kerkar · Undergraduate research, University of California, Irvine
 
 ## Abstract
 
@@ -326,7 +326,7 @@ The notebook that produces every table and figure is DR_classification_APTOS.ipy
 
 The follow-up run in section 6.4 is DR_classification_APTOS_run2.ipynb.
 
-Both notebooks, the result tables and the figures are at [github.com/skerk001/diabetic-retinopathy-classification](https://github.com/skerk001/diabetic-retinopathy-classification).
+Both notebooks, the result tables and the figures are at [github.com/skerk001/diabetic-retinopathy-research](https://github.com/skerk001/diabetic-retinopathy-research).
 
 ## References
 

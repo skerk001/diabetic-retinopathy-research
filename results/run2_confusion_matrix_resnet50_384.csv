@@ -1,0 +1,6 @@
+true\predicted,No DR,Mild,Moderate,Severe,Proliferative
+No DR,350,8,1,0,0
+Mild,2,57,9,0,0
+Moderate,2,30,128,17,8
+Severe,0,1,9,21,4
+Proliferative,0,2,9,10,33

@@ -1,0 +1,4 @@
+model,px,params_M,val_acc,val_f1_weighted,val_f1_macro,val_auc_ovr,val_qwk,test_acc,test_f1_weighted,test_f1_macro,test_auc_ovr,test_qwk
+baseline,224,0.26,0.758,0.704,0.408,0.865,0.717,0.745,0.702,0.415,0.874,0.712
+custom,224,4.83,0.581,0.517,0.303,0.821,0.49,0.586,0.539,0.344,0.828,0.492
+resnet50,224,23.6,0.818,0.795,0.574,0.934,0.83,0.795,0.781,0.577,0.929,0.843

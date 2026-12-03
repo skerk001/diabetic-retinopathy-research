@@ -1,0 +1,7 @@
+grade,train,val,test,total,pct
+No DR,1257,180,359,1796,51.3
+Mild,236,34,68,338,9.6
+Moderate,645,92,185,922,26.3
+Severe,124,18,35,177,5.1
+Proliferative,190,27,54,271,7.7
+Total,2452,351,701,3504,100.0
